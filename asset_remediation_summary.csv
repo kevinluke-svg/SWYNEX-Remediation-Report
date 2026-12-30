@@ -1,0 +1,4 @@
+asset,configuration_change_events,high_source_severity_events,medium_source_severity_events,low_source_severity_events,recommended_work_package,current_status
+LAB-01,4,1,2,1,Collect approvals and configuration diffs; compare effective settings with approved baseline; remediate only verified deviations through change control.,Evidence collection required — no confirmed vulnerability or completed remediation
+LAB-02,3,1,0,2,Collect approvals and configuration diffs; compare effective settings with approved baseline; remediate only verified deviations through change control.,Evidence collection required — no confirmed vulnerability or completed remediation
+LAB-03,4,2,1,1,Collect approvals and configuration diffs; compare effective settings with approved baseline; remediate only verified deviations through change control.,Evidence collection required — no confirmed vulnerability or completed remediation

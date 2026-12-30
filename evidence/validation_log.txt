@@ -1,0 +1,19 @@
+Task 04 — Remediation Plan Validation Log
+Dataset: input_practice-data.csv (fictional practice data)
+
+T01 — Normal input
+Expected: Accept 24 records, 3 assets and 11 configuration-change observations.
+Observed: Accepted: 24 records; 3 assets; 11 configuration-change observations.
+Result: PASS
+
+T02 — Empty input
+Expected: Reject an empty input.
+Observed: Rejected: input is empty or missing.
+Result: PASS
+
+T03 — Constraint violation
+Expected: Reject a synthetic record with unsupported severity 'urgent'.
+Observed: Rejected: unsupported severity value 'urgent'.
+Result: PASS
+
+Note: Tests validate input handling and reproducibility only. They do not prove that a configuration was insecure or remediated.

@@ -1,0 +1,5 @@
+Accepted: 24 records; 3 assets; 11 configuration-change observations.
+Configuration-change observations prioritized: 11
+Assets with remediation work packages: 3
+Validation: T01=PASS, T02=PASS, T03=PASS
+Generated: remediation_plan.csv, retest_evidence_plan.csv, asset_remediation_summary.csv, validation_results.csv
